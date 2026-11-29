@@ -60,14 +60,54 @@
     <Compile Include="Core\MainWindow.Designer.cs">
       <DependentUpon>MainWindow.cs</DependentUpon>
     </Compile>
+    <Compile Include="Dialogs\SettingsDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dialogs\SettingsDialog.Designer.cs">
+      <DependentUpon>SettingsDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Dialogs\MiniRconWindow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dialogs\MiniRconWindow.Designer.cs">
+      <DependentUpon>MiniRconWindow.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Dialogs\SessionViewerDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dialogs\SessionViewerDialog.Designer.cs">
+      <DependentUpon>SessionViewerDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Dialogs\SoundSettingsDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dialogs\SoundSettingsDialog.Designer.cs">
+      <DependentUpon>SoundSettingsDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Dialogs\ColorSchemeDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dialogs\ColorSchemeDialog.Designer.cs">
+      <DependentUpon>ColorSchemeDialog.cs</DependentUpon>
+    </Compile>
     <Compile Include="RCON\Models\RconMessage.cs" />
     <Compile Include="RCON\Models\ServerStatus.cs" />
     <Compile Include="RCON\Models\PlayerInfo.cs" />
+    <Compile Include="Models\ConnectionProfile.cs" />
+    <Compile Include="Models\ColorSettings.cs" />
+    <Compile Include="Models\ColorScheme.cs" />
+    <Compile Include="Models\CommandMacro.cs" />
+    <Compile Include="Models\ClientPreferences.cs" />
     <Compile Include="RCON\IConnection.cs" />
     <Compile Include="RCON\WebSocketConnection.cs" />
     <Compile Include="RCON\TcpConnection.cs" />
     <Compile Include="RCON\AceRconClient.cs" />
     <Compile Include="Utilities\Logger.cs" />
+    <Compile Include="Utilities\ProfileManager.cs" />
+    <Compile Include="Utilities\SoundManager.cs" />
+    <Compile Include="Utilities\MacroManager.cs" />
+    <Compile Include="Utilities\ServerMonitor.cs" />
+    <Compile Include="Utilities\SessionLogger.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <EmbeddedResource Include="Core\MainWindow.resx">
       <DependentUpon>MainWindow.cs</DependentUpon>
